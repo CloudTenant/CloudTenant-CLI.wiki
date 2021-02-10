@@ -8,7 +8,7 @@ In this current development version, only the base features that would allow a u
 
 For the first production version `v1.0.0`, only the following features are considered to be added
 
-- **[Startup]** Implementing a native solution to generate a startup script for `linux` and` darwin` platforms;
+- **[Startup]** Implementing a native solution to generate a startup script for `linux` and `darwin` platforms;
 - **[Sys Req]** Make the application run on other NodeJS versions prior to v14.14;
 
 ### Other features
