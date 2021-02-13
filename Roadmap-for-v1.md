@@ -11,6 +11,7 @@ For the first production version `v1.0.0`, only the following features are consi
 - **[Startup]** Implementing a native solution to generate a startup script for `linux` and `darwin` platforms;
 - **[Startup]** The command that will be generated to create a startup behavior will also include a command to start the process immediately. In the current implementation, the process that will handle all backup links will only start at startup.
 - **[Startup]** The command that will be generated to remove the startup behavior will also include a command to kill the current process
+- **[Startup]** The `startup` command will be able to inform the user if the command has been executed previously and the process is active
 - **[Sys Req]** Make the application run on other NodeJS versions prior to v14.14;
 
 ### Other features
